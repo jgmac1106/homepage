@@ -169,5 +169,18 @@
     "author": "Greg McVerry",
     "access": "PUBLIC",
     "publish_status": "published"
+  },
+  {
+    "id": "local:celebrityfakes",
+    "source": "local",
+    "type": "articles",
+    "url": "/celebrityfakes",
+    "title": "Paid Celebrities In Ukraine, More Nonsense in the Storm of BS",
+    "summary": "",
+    "date": "2026-11-28",
+    "tags": [],
+    "author": "Greg McVerry",
+    "access": "PUBLIC",
+    "publish_status": "published"
   }
 ]

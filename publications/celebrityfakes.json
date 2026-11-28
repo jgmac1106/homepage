@@ -1,0 +1,56 @@
+{
+  "url": "https://jgregorymcverry.com/celebrityfakes",
+  "files": {
+    "celebrityfakes.php": {
+      "before": null,
+      "after": "9d0c8fe9ab6391bed5de565e915447872f7c86e4b03726f10225885a322de146",
+      "local": null
+    },
+    "archive/data/new-posts.json": {
+      "before": "d1ab15024aac7a79b3b3b530166130f920097d270ae34c279d407cc2a64b03d9",
+      "after": "b8a36df70c618eb4936db7e5bc7688d16eb5f80fad015e4ef07a62bb2716580f",
+      "local": "d1ab15024aac7a79b3b3b530166130f920097d270ae34c279d407cc2a64b03d9"
+    },
+    "archive/library.php": {
+      "before": "9d4470dc3f4403803ebcf6afda8f673251bfd08984c61c4623b4b1e440a876fb",
+      "after": "7be979c71ace744a48d580d9be05533669ffb42d646dbb52cee418554e006093",
+      "local": "7be979c71ace744a48d580d9be05533669ffb42d646dbb52cee418554e006093"
+    },
+    "articles/index.html": {
+      "before": "331a75056de00fd34c6ebc1d6106b1a52a4e4ca413b170b45a1d2f2b0fadba98",
+      "after": "a6784ba06fcbd225399fe799753fa7bd0778d1ee63db9076b36e18aa5959628a",
+      "local": "331a75056de00fd34c6ebc1d6106b1a52a4e4ca413b170b45a1d2f2b0fadba98"
+    },
+    "articles/page-2.html": {
+      "before": "0b5c0b365d94ab882ec66d6e389efc2f4d4512520de611334bc98ecb7fc0e5fa",
+      "after": "35507061683d117e875932b4ba849c3bae731ea469e22e33035cf41cba99ab05",
+      "local": "0b5c0b365d94ab882ec66d6e389efc2f4d4512520de611334bc98ecb7fc0e5fa"
+    },
+    "articles/page-3.html": {
+      "before": "0a177f0711362107c94110b841f8683583f6bb43fc5b9d76a24a2963b3e5c25c",
+      "after": "7ad3f0d985efa23cfef341076d4020801272966592443c59e5f93a4c9fff3d28",
+      "local": "0a177f0711362107c94110b841f8683583f6bb43fc5b9d76a24a2963b3e5c25c"
+    },
+    "articles/page-4.html": {
+      "before": "4113304a56ced4b715e2559178647a60125305f59527a9727337e479218a7e0d",
+      "after": "6d82f5d3401e4b1c5370c7fbde431e5d1b0180199124d6633901120ed1df6684",
+      "local": "4113304a56ced4b715e2559178647a60125305f59527a9727337e479218a7e0d"
+    },
+    "articles/page-5.html": {
+      "before": "5b729ba99b6061ee6ca14d96fd364001dd3826337140770ec528934a8f7e352e",
+      "after": "76323c5c927413890974e82c5b07676ec57305c3bb67c4354cc4bd366e7b4d53",
+      "local": "5b729ba99b6061ee6ca14d96fd364001dd3826337140770ec528934a8f7e352e"
+    },
+    "articles/page-6.html": {
+      "before": null,
+      "after": "c86a1a2b844e4e81ae9f63fcc21d435a10ce44d54ec80842bea0b09e36e1e643",
+      "local": null
+    },
+    "articles/feed.xml": {
+      "before": "29bbda5cffcaa3bbb295eac54d71a396916a7db24a03b90851820241c0f8b073",
+      "after": "cd813988d3541859f81660bb12b17c791c7e134c99073a815db6d652fa7540b0",
+      "local": "29bbda5cffcaa3bbb295eac54d71a396916a7db24a03b90851820241c0f8b073"
+    }
+  },
+  "published_at": "2026-11-28T14:41:23.602497+00:00"
+}
