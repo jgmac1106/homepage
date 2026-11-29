@@ -182,5 +182,18 @@
     "author": "Greg McVerry",
     "access": "PUBLIC",
     "publish_status": "published"
+  },
+  {
+    "id": "local:usaidlies",
+    "source": "local",
+    "type": "articles",
+    "url": "/usaidlies",
+    "title": "Lies About the USAID",
+    "summary": "",
+    "date": "2026-11-29",
+    "tags": [],
+    "author": "Greg McVerry",
+    "access": "PUBLIC",
+    "publish_status": "published"
   }
 ]
