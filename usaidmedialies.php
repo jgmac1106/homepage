@@ -15,11 +15,11 @@
 
 <p>According to Reporters Without Borders, citing a USAID fact sheet, in 2023 the agency funded training and support for 6,200 journalists. USAID reported they assisted 707 non-state news outlets and supported 279 media-sector civil society organizations. They provided real media-assistance activities. We want to support journalists overseas. In oppressive regimes journalists get murdered.</p>
 
-
+<video controls="" playsinline="" preload="metadata">
   <source src="https://jgregorymcverry.com/videos/journalists.mp4" type="video/mp4">
   Your browser does not support embedded video.
   <a href="https://jgregorymcverry.com/videos/journalists.mp4">Download the video</a>.
-
+</video>
 
 <p>However, “training and support” does not mean participant journalist got a salary as  USAID employee. We can't actually read the Fact Sheet from USAID about the journalist support, because it got stripped from the website. Further the 6200 number has nothing to do with the list of half truths and conjecture that follow the claims. When you look at the data you realize Enron Musk and their cronies fib a ton.</p>
 
