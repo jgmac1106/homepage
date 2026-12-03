@@ -1,0 +1,56 @@
+{
+  "url": "https://jgregorymcverry.com/oldisnew",
+  "files": {
+    "oldisnew.php": {
+      "before": null,
+      "after": "1fcc000a172de9d6c91eb693ba288d47d3508bae8006b814e41d222cb146cd83",
+      "local": null
+    },
+    "archive/data/new-posts.json": {
+      "before": "5413f861304e744a0e729ec62007ff942e45c17afd871cb6ce156ef7eb44cf90",
+      "after": "d99b82d360f9b9057995610331b85c8662b75637407f453366d081412953a412",
+      "local": "5413f861304e744a0e729ec62007ff942e45c17afd871cb6ce156ef7eb44cf90"
+    },
+    "archive/library.php": {
+      "before": "9d4470dc3f4403803ebcf6afda8f673251bfd08984c61c4623b4b1e440a876fb",
+      "after": "7be979c71ace744a48d580d9be05533669ffb42d646dbb52cee418554e006093",
+      "local": "7be979c71ace744a48d580d9be05533669ffb42d646dbb52cee418554e006093"
+    },
+    "articles/index.html": {
+      "before": "05a0aa39401b28c1abd09daf11534eae5d7794d346021717e70977207a71f917",
+      "after": "994039d0900e8dd6b2b78006d22466294a8e3e67c712434af71871a83be71e71",
+      "local": "05a0aa39401b28c1abd09daf11534eae5d7794d346021717e70977207a71f917"
+    },
+    "articles/page-2.html": {
+      "before": "5338d2d514178cfcea41e6a03ff0316a163f9fa3a700cfa56a5f745913421876",
+      "after": "7d19b1381357cd0f9d75618814175b35f7508dec705835694f52341990b3ee73",
+      "local": "5338d2d514178cfcea41e6a03ff0316a163f9fa3a700cfa56a5f745913421876"
+    },
+    "articles/page-3.html": {
+      "before": "734571a0bb72506028f9fdbfb9259b424d17512032d809ffc628b4c47a2c23d9",
+      "after": "0e4ea2b8720e31c1a9edfec8ea8fc587f472e61f1d02638deb6c1fc6576a6894",
+      "local": "734571a0bb72506028f9fdbfb9259b424d17512032d809ffc628b4c47a2c23d9"
+    },
+    "articles/page-4.html": {
+      "before": "cb202eec5f3e8e9842030878b8047df068a894aa9b6921b05bf2308254e3229b",
+      "after": "6dd4a8d5f88537d3941a5130c5ebad3038ddddf2f6e6ca6b9c4399bac2d4933f",
+      "local": "cb202eec5f3e8e9842030878b8047df068a894aa9b6921b05bf2308254e3229b"
+    },
+    "articles/page-5.html": {
+      "before": "d0dd9a048ef98e2c50bc58e107d17a7db07128303b1dfe5fb45eb9badf42104b",
+      "after": "dceae504d0acfb0d0f0c86e7686b16be030a1d7ba57b1023133b62055e2644d0",
+      "local": "d0dd9a048ef98e2c50bc58e107d17a7db07128303b1dfe5fb45eb9badf42104b"
+    },
+    "articles/page-6.html": {
+      "before": "21136560d34228b45c7cae037c9189015773e6efa8f96ed3a42974c9936fde7a",
+      "after": "c32503cd7a40f1acb6aeddc6792e9b5bfc297d73d15fed2c8ce7d55a23999cd4",
+      "local": "21136560d34228b45c7cae037c9189015773e6efa8f96ed3a42974c9936fde7a"
+    },
+    "articles/feed.xml": {
+      "before": "fa56c66188168a63303e21e76a6d732e757ec9089213e5f44065fb23621e4d05",
+      "after": "00a9085131d7ea2f8aea36826572f898d47f28c398140f2d48a64e851479e241",
+      "local": "fa56c66188168a63303e21e76a6d732e757ec9089213e5f44065fb23621e4d05"
+    }
+  },
+  "published_at": "2026-12-03T15:01:34.486063+00:00"
+}
