@@ -1,0 +1,56 @@
+{
+  "url": "https://jgregorymcverry.com/priming-the-pump-for-the-satanic-panic",
+  "files": {
+    "priming-the-pump-for-the-satanic-panic.php": {
+      "before": null,
+      "after": "5002840b9756f8132d9d2d93883b6e59d56bfd1f0f14a8cbf5f1bac158481b2a",
+      "local": null
+    },
+    "archive/data/new-posts.json": {
+      "before": "fd3a8dae83711b63649139ec65f2e918d13d3e513612e2170318a083ac27f1d3",
+      "after": "1131c1b2ec76744ce65f4fef5ad27190e541f1f3ea82311498bb7c207756e516",
+      "local": "fd3a8dae83711b63649139ec65f2e918d13d3e513612e2170318a083ac27f1d3"
+    },
+    "archive/library.php": {
+      "before": "9d4470dc3f4403803ebcf6afda8f673251bfd08984c61c4623b4b1e440a876fb",
+      "after": "7be979c71ace744a48d580d9be05533669ffb42d646dbb52cee418554e006093",
+      "local": "7be979c71ace744a48d580d9be05533669ffb42d646dbb52cee418554e006093"
+    },
+    "articles/index.html": {
+      "before": "994039d0900e8dd6b2b78006d22466294a8e3e67c712434af71871a83be71e71",
+      "after": "ed465f4329fe7bc35b989f0c216c28bc9dbf56dd7044f6df6d9768cc5993cbe7",
+      "local": "994039d0900e8dd6b2b78006d22466294a8e3e67c712434af71871a83be71e71"
+    },
+    "articles/page-2.html": {
+      "before": "7d19b1381357cd0f9d75618814175b35f7508dec705835694f52341990b3ee73",
+      "after": "487b2ad3dba471792f4ad310d87d14c657fdbbb7fb1955c76130ffe7a732046d",
+      "local": "7d19b1381357cd0f9d75618814175b35f7508dec705835694f52341990b3ee73"
+    },
+    "articles/page-3.html": {
+      "before": "0e4ea2b8720e31c1a9edfec8ea8fc587f472e61f1d02638deb6c1fc6576a6894",
+      "after": "cf6adcbedc3902b197665907e5a26cf3b45f0a6e807e5f51aa2ce724bacff5ac",
+      "local": "0e4ea2b8720e31c1a9edfec8ea8fc587f472e61f1d02638deb6c1fc6576a6894"
+    },
+    "articles/page-4.html": {
+      "before": "6dd4a8d5f88537d3941a5130c5ebad3038ddddf2f6e6ca6b9c4399bac2d4933f",
+      "after": "8ca37712736a19ec68be298bb227907d12c74ec4e20cf2546646d35bbe3b7c58",
+      "local": "6dd4a8d5f88537d3941a5130c5ebad3038ddddf2f6e6ca6b9c4399bac2d4933f"
+    },
+    "articles/page-5.html": {
+      "before": "dceae504d0acfb0d0f0c86e7686b16be030a1d7ba57b1023133b62055e2644d0",
+      "after": "6d6d3a98ab0a4daf09d83ca4f36e352226147c5c05d8f5953bef872f35fd7710",
+      "local": "dceae504d0acfb0d0f0c86e7686b16be030a1d7ba57b1023133b62055e2644d0"
+    },
+    "articles/page-6.html": {
+      "before": "c32503cd7a40f1acb6aeddc6792e9b5bfc297d73d15fed2c8ce7d55a23999cd4",
+      "after": "b215d40f2827d0f0ec168fd75d8e358fd01d04155ec7173bd6a1d2c4867e7ba0",
+      "local": "c32503cd7a40f1acb6aeddc6792e9b5bfc297d73d15fed2c8ce7d55a23999cd4"
+    },
+    "articles/feed.xml": {
+      "before": "00a9085131d7ea2f8aea36826572f898d47f28c398140f2d48a64e851479e241",
+      "after": "ec0df53ad4ff45f79c504df49e30f9eed26fb15c46e74e32bf8a8ec36acea28f",
+      "local": "00a9085131d7ea2f8aea36826572f898d47f28c398140f2d48a64e851479e241"
+    }
+  },
+  "published_at": "2026-12-17T23:05:35.962596+00:00"
+}

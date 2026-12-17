@@ -234,5 +234,20 @@
     "author": "Greg McVerry",
     "access": "PUBLIC",
     "publish_status": "published"
+  },
+  {
+    "id": "local:priming-the-pump-for-the-satanic-panic",
+    "source": "local",
+    "type": "articles",
+    "url": "/priming-the-pump-for-the-satanic-panic",
+    "title": "Priming the Pump for the Satanic Panic",
+    "summary": "The Satanic Panic had a reading list.",
+    "date": "2026-12-17",
+    "tags": [
+      "satanic panic"
+    ],
+    "author": "Greg McVerry",
+    "access": "PUBLIC",
+    "publish_status": "published"
   }
 ]
