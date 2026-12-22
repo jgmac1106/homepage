@@ -9,6 +9,24 @@
   <a class="p-name u-url" href="http://jgregorymcverry.com" rel="me">Greg McVerry</a><br>
     </div>
 <section class="card-container">
+     <?php
+     $vatniksFile = __DIR__ . '/vatniks.json';
+     $vatniks = is_readable($vatniksFile) ? json_decode(file_get_contents($vatniksFile), true) : null;
+     if (is_string($vatniks['title'] ?? null) && is_array($vatniks['images'] ?? null)):
+     ?>
+     <article class="h-entry card">
+        <header class="card__title">
+           <h3 class="p-name"><?= htmlspecialchars($vatniks['title'], ENT_QUOTES, 'UTF-8') ?></h3>
+        </header>
+        <figure class="card__thumbnail">
+            <img class="u-featured" src="/images/vatniks/fieldguide.jpg" alt="How to Spot a Vatnik" style="object-fit: contain">
+        </figure>
+        <div class="p-summary card__description">
+          <p>A collection of <?= count($vatniks['images']) ?> political cartoons.</p>
+        </div>
+        <a href="/vatniks" class="u-url button">View</a>
+     </article>
+     <?php endif; ?>
      <article class="h-entry card">
         <header class="card__title">
            <h3 class="p-name">IndieWebCamp NYC Photos</h3>

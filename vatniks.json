@@ -1,0 +1,120 @@
+{
+  "title": "Vatniks",
+  "images": {
+    "fieldguide.jpg": {
+      "title": "How to Spot a Vatnik",
+      "caption": "A field guide in nine sketches.",
+      "alt": "A grid of cartoon figures with the hand-lettered title “How to Spot a Vatnik.”"
+    },
+    "dorkmaga.png": {
+      "title": "Dork MAGA",
+      "caption": "Blue eyes against a field of red.",
+      "alt": "A gray caricature with swept-back hair stands above the words “Dork MAGA.”"
+    },
+    "washermachine.png": {
+      "title": "The Washing Machine",
+      "caption": "A closer look at the last sketch in the top row of the field guide.",
+      "alt": "A wide-eyed figure carries a washing machine strapped to its back."
+    },
+    "elbridgecolby.jpg": {
+      "title": "Elbridge Colby",
+      "caption": "“Frankly puerile mockery” gets a second reading.",
+      "alt": "A gray face beside slanted lettering on a purple and black background."
+    },
+    "basedmikelee.jpg": {
+      "title": "Based Mike Lee",
+      "caption": "A request for an investigation, addressed to himself.",
+      "alt": "White text reads “Based Mike Lee demands Senator Mike Lee investigate NAFO now.”"
+    },
+    "maxbluementhal.jpg": {
+      "title": "Max Blumenthal",
+      "caption": "“I are am a journalism.”",
+      "alt": "A close-up caricature beside tilted black type on a red gradient."
+    },
+    "alexrubenstein.jpg": {
+      "title": "Alex Rubenstein",
+      "caption": "A portrait in three-quarter view.",
+      "alt": "A bearded cartoon figure wearing glasses, with a red nose and one purple eye."
+    },
+    "andykoryboyko.jpg": {
+      "title": "Andy Korybko",
+      "caption": "A face drawn across the seams of a padded coat.",
+      "alt": "A gray figure with a raised collar, a red nose and heavy boots."
+    },
+    "flynnbitch.jpg": {
+      "title": "Flynn",
+      "caption": "A high collar frames a long face.",
+      "alt": "A stern cartoon figure with mismatched eyes and dark boots."
+    },
+    "speakerjohnson.jpg": {
+      "title": "Speaker Johnson",
+      "caption": "“Call me Joachim von Ribbentrop.”",
+      "alt": "A caricature in glasses beside tall black lettering on a lime background."
+    },
+    "texitmiller.jpg": {
+      "title": "Texit Miller",
+      "caption": "A cowboy hat nearly as wide as the figure is tall.",
+      "alt": "A smiling cartoon cowboy next to the words “Da Federales El Killo Tucker Carlson.”"
+    },
+    "zarkhova.jpg": {
+      "title": "Maria Zakharova",
+      "caption": "A portrait paired with a line about NAFO.",
+      "alt": "A blond cartoon figure next to slanting blue lettering on black."
+    },
+    "gerasimov.jpg": {
+      "title": "Gerasimov",
+      "caption": "Two yellow stars mark the collar.",
+      "alt": "A gray military caricature with side-parted hair and a downturned mouth."
+    },
+    "johnsonvatnik.png": {
+      "title": "Johnson",
+      "caption": "A second portrait of the speaker.",
+      "alt": "A grinning cartoon figure with rectangular glasses and a pointed collar."
+    },
+    "timpool.jpg": {
+      "title": "Tim Pool",
+      "caption": "A ribbed beanie replaces the usual tufts of hair.",
+      "alt": "A stubbled cartoon face under a gray knit cap."
+    },
+    "laurenboebert.jpg": {
+      "title": "Lauren Boebert",
+      "caption": "A small figure in a wide white frame.",
+      "alt": "A cartoon figure with long dark hair, glasses and an open mouth."
+    },
+    "marjorietaylorgreene.jpg": {
+      "title": "Marjorie Taylor Greene",
+      "caption": "One word and a curved yellow arrow.",
+      "alt": "The word “insurrectionist” points to a blond caricature on a black background."
+    },
+    "mattgaetz.jpg": {
+      "title": "Matt Gaetz",
+      "caption": "A portrait at the far left of the frame.",
+      "alt": "A square-jawed figure with dark hair, red eyes and black boots."
+    },
+    "georgegalloway.jpg": {
+      "title": "George Galloway",
+      "caption": "A small portrait under a rounded brim.",
+      "alt": "A tiny gray cartoon figure in glasses and a dark hat."
+    },
+    "sarahbliss.jpg": {
+      "title": "Sarah Bliss",
+      "caption": "Three languages in one line.",
+      "alt": "A long-haired figure beside the words “Si, I Sprekenzee Russian.”"
+    },
+    "soloyov.jpg": {
+      "title": "Solovyov",
+      "caption": "A few dark lines trace the edges of the face.",
+      "alt": "A pale gray figure with short hair and one purple eye."
+    },
+    "magachudnik.jpg": {
+      "title": "MAGA Chudnik",
+      "caption": "The red cap returns in the next cartoon.",
+      "alt": "A figure in a red MAGA hat wears a white shirt with a small American flag."
+    },
+    "usefulidiot.jpg": {
+      "title": "What Kind of Useful Idiot Are You?",
+      "caption": "Two red hats and the same refrain.",
+      "alt": "Two cartoons above a dog in camouflage, with the words “I is anti-war” and “Go Putin.”"
+    }
+  }
+}
