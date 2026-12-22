@@ -9,6 +9,24 @@
   <a class="p-name u-url" href="http://jgregorymcverry.com" rel="me">Greg McVerry</a><br>
     </div>
 <section class="card-container">
+     <?php
+     $vatniks = require __DIR__ . '/vatniks-gallery.php';
+     if ($vatniks['images']):
+         $cover = array_key_first($vatniks['images']);
+     ?>
+     <article class="h-entry card">
+        <header class="card__title">
+           <h3 class="p-name"><?= htmlspecialchars($vatniks['title'], ENT_QUOTES, 'UTF-8') ?></h3>
+        </header>
+        <figure class="card__thumbnail">
+            <img class="u-featured" src="/images/vatniks/<?= rawurlencode($cover) ?>" alt="<?= htmlspecialchars($vatniks['images'][$cover]['alt'], ENT_QUOTES, 'UTF-8') ?>" style="object-fit: contain">
+        </figure>
+        <div class="p-summary card__description">
+          <p>A collection of <?= count($vatniks['images']) ?> political cartoons.</p>
+        </div>
+        <a href="/vatniks" class="u-url button">View</a>
+     </article>
+     <?php endif; ?>
      <article class="h-entry card">
         <header class="card__title">
            <h3 class="p-name">IndieWebCamp NYC Photos</h3>

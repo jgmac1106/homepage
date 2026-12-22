@@ -39,6 +39,24 @@ Removing previously tracked media/logs does not erase them from old Git history.
 download. That new image directory is included. The distinct, empty server file
 `photos/Vatniks` is preserved.
 
+## Editing the Vatniks gallery
+
+Open `/vatniks?edit` to edit the collection title and the title and caption
+under each image. Choose **Download vatniks.json** before closing the tab.
+Replace the repository's root `vatniks.json` with that download, then reload
+`/vatniks` to review the gallery. The editor never writes to the server.
+
+The gallery and Photos index read the files directly in `images/vatniks/`
+(JPEG, PNG, GIF, WebP and AVIF). Keep only artwork intended for display there.
+The keys under `images` in `vatniks.json` are exact filenames in display order.
+Each entry has a `title`, a `caption` and independent `alt` text. New files
+appear at the end with a title derived from the filename. Files absent from
+the current host are omitted from the page and the editor's download.
+
+In the editor, open **Compare a local folder** and select `images/vatniks`
+or its parent `images` to see filenames present on only one side.
+The comparison runs locally and does not upload or change files.
+
 ## Updating the live site
 
 GitHub pushes validate the source; they do not deploy. The former automatic FTP

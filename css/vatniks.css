@@ -1,0 +1,202 @@
+body {
+  background: #f5f4f0;
+  color: #201e1d;
+  accent-color: #a12528;
+}
+
+.leading {
+  height: auto;
+  padding: 1.5rem 0;
+  text-shadow: 0 1px 6px #000;
+}
+
+.leading p {
+  font: bold clamp(1.3rem, 4.6vw, 3rem)/1.1 sans-serif;
+  margin: 0;
+}
+
+.leading .tagline {
+  font: normal 1rem/1.5 sans-serif;
+  letter-spacing: .1em;
+}
+
+header, .footer_info {
+  background: #252523;
+}
+
+.Navbar__Items {
+  padding: .8rem 5%;
+}
+
+.Navbar__Link {
+  font-size: .85rem;
+}
+
+.footer_info a {
+  color: white;
+}
+
+main {
+  width: min(90%, 84rem);
+  margin: clamp(2rem, 4vw, 4rem) auto;
+  font-size: 1rem;
+  overflow-wrap: anywhere;
+}
+
+main a {
+  color: inherit;
+  text-underline-offset: .2em;
+}
+
+.collection {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.6rem;
+}
+
+.breadcrumb {
+  font-size: .8rem;
+  font-weight: bold;
+  color: #9c2926;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+h1 {
+  font: bold clamp(3rem, 6vw, 5rem)/1 Georgia, serif;
+  text-align: left;
+  margin: .4rem 0 .7rem;
+  letter-spacing: -.045em;
+}
+
+.toggle {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+}
+
+.toggle input {
+  width: 1.15rem;
+  height: 1.15rem;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+  gap: clamp(1rem, 2vw, 2rem);
+}
+
+.gallery {
+  position: relative;
+  background: white;
+  border: 1px solid #dcdad4;
+}
+
+.galleryPhoto, .picTitle {
+  display: block;
+}
+
+.galleryPhoto img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+}
+
+.galleryPhoto:focus-visible {
+  outline: 3px solid #9c2926;
+  outline-offset: 3px;
+}
+
+.galleryCaption {
+  padding: 1rem;
+  line-height: 1.45;
+}
+
+.picTitle {
+  font: bold 1.35rem/1.2 Georgia, serif;
+  margin-bottom: .3rem;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  main:has(#captions:not(:checked)) .galleryCaption {
+    position: absolute;
+    inset: auto 0 0;
+    background: rgba(79, 10, 18, .93);
+    color: white;
+    pointer-events: none;
+    transition: opacity .2s;
+  }
+
+  main:has(#captions:not(:checked)) .gallery:not(:hover, :focus-within) .galleryCaption {
+    opacity: 0;
+  }
+}
+
+@media (hover: none), (pointer: coarse) {
+  .toggle {
+    display: none;
+  }
+}
+
+.editor-help, main button {
+  font: 1rem/1.5 sans-serif;
+}
+
+.compare, .compare[open] {
+  background: white;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+
+.compare summary, .compare[open] summary {
+  text-align: left;
+  cursor: pointer;
+  font-weight: bold;
+  color: #8c2223;
+}
+
+.compare label, .compare input, .compare output {
+  display: block;
+  max-width: 100%;
+  margin-top: .5rem;
+}
+
+.compare output {
+  white-space: pre-line;
+}
+
+figcaption small {
+  display: block;
+  margin-bottom: .4rem;
+  font-size: .85rem;
+  color: #595654;
+}
+
+main button {
+  padding: .6rem 1rem;
+  background: #8c2223;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+h1 input, figcaption input, figcaption textarea {
+  width: 100%;
+  font: inherit;
+  padding: .35rem;
+  border: 1px solid #aaa;
+}
+
+h1 input {
+  font-size: 2rem;
+}
+
+figcaption textarea {
+  min-height: 6rem;
+  resize: vertical;
+}
