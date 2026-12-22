@@ -46,10 +46,16 @@ under each image. Choose **Download vatniks.json** before closing the tab.
 Replace the repository's root `vatniks.json` with that download, then reload
 `/vatniks` to review the gallery. The editor never writes to the server.
 
-You can also edit `vatniks.json` directly. The keys under `images` are exact
-filenames in `images/vatniks/`, in display order. Each entry has a `title`,
-a `caption` and independent `alt` text. The Photos index reads the same
-collection title and image count.
+The gallery and Photos index read the files directly in `images/vatniks/`
+(JPEG, PNG, GIF, WebP and AVIF). Keep only artwork intended for display there.
+The keys under `images` in `vatniks.json` are exact filenames in display order.
+Each entry has a `title`, a `caption` and independent `alt` text. New files
+appear at the end with a title derived from the filename. Files absent from
+the current host are omitted from the page and the editor's download.
+
+In the editor, open **Compare a local folder** and select `images/vatniks`
+or its parent `images` to see filenames present on only one side.
+The comparison runs locally and does not upload or change files.
 
 ## Updating the live site
 

@@ -10,16 +10,16 @@
     </div>
 <section class="card-container">
      <?php
-     $vatniksFile = __DIR__ . '/vatniks.json';
-     $vatniks = is_readable($vatniksFile) ? json_decode(file_get_contents($vatniksFile), true) : null;
-     if (is_string($vatniks['title'] ?? null) && is_array($vatniks['images'] ?? null)):
+     $vatniks = require __DIR__ . '/vatniks-gallery.php';
+     if ($vatniks['images']):
+         $cover = array_key_first($vatniks['images']);
      ?>
      <article class="h-entry card">
         <header class="card__title">
            <h3 class="p-name"><?= htmlspecialchars($vatniks['title'], ENT_QUOTES, 'UTF-8') ?></h3>
         </header>
         <figure class="card__thumbnail">
-            <img class="u-featured" src="/images/vatniks/fieldguide.jpg" alt="How to Spot a Vatnik" style="object-fit: contain">
+            <img class="u-featured" src="/images/vatniks/<?= rawurlencode($cover) ?>" alt="<?= htmlspecialchars($vatniks['images'][$cover]['alt'], ENT_QUOTES, 'UTF-8') ?>" style="object-fit: contain">
         </figure>
         <div class="p-summary card__description">
           <p>A collection of <?= count($vatniks['images']) ?> political cartoons.</p>

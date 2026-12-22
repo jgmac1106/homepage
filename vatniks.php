@@ -1,6 +1,6 @@
 <?php
 // Edit vatniks.json to change the heading, image order, titles, captions and alt text.
-$gallery = json_decode(file_get_contents(__DIR__ . '/vatniks.json'), true, 512, JSON_THROW_ON_ERROR);
+$gallery = require __DIR__ . '/vatniks-gallery.php';
 function escapeGalleryText(string $text): string {
     return htmlspecialchars($text, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 }

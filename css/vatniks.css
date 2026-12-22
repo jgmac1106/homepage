@@ -147,6 +147,36 @@ h1 {
   font: 1rem/1.5 sans-serif;
 }
 
+.compare, .compare[open] {
+  background: white;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+
+.compare summary, .compare[open] summary {
+  text-align: left;
+  cursor: pointer;
+  font-weight: bold;
+  color: #8c2223;
+}
+
+.compare label, .compare input, .compare output {
+  display: block;
+  max-width: 100%;
+  margin-top: .5rem;
+}
+
+.compare output {
+  white-space: pre-line;
+}
+
+figcaption small {
+  display: block;
+  margin-bottom: .4rem;
+  font-size: .85rem;
+  color: #595654;
+}
+
 main button {
   padding: .6rem 1rem;
   background: #8c2223;
