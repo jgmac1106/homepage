@@ -249,5 +249,18 @@
     "author": "Greg McVerry",
     "access": "PUBLIC",
     "publish_status": "published"
+  },
+  {
+    "id": "local:2026-12-29-1",
+    "source": "local",
+    "type": "notes",
+    "url": "/notes/2026-12-29-1",
+    "title": "I added 17 new readings to my reading collection. Two are English translations, listed alongside the Hungarian and…",
+    "summary": "",
+    "date": "2026-12-29",
+    "tags": [],
+    "author": "Greg McVerry",
+    "access": "PUBLIC",
+    "publish_status": "published"
   }
 ]

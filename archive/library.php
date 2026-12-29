@@ -85,8 +85,14 @@ function archive_date_label($date) {
 // Fixed-width catalog indexes keep memory bounded as the archive grows.
 function archive_catalog_root() { return __DIR__.'/data/catalog'; }
 function archive_new_entries() {
-    $path=__DIR__.'/data/new-posts.json'; if (!is_file($path)) return [];
-    $rows=json_decode(file_get_contents($path),true); if (!is_array($rows)) throw new RuntimeException('New post index is unavailable.');
+    // Public imports join recent posts in the same archive, calendar and RSS feed.
+    $rows=[];
+    foreach (['new-posts.json','wordpress.json'] as $name) {
+        $path=__DIR__.'/data/'.$name; if (!is_file($path)) continue;
+        $part=json_decode(file_get_contents($path),true);
+        if (!is_array($part)) throw new RuntimeException('Post index is unavailable.');
+        $rows=array_merge($rows,$part);
+    }
     $out=[]; foreach ($rows as $row) {
         if (!is_array($row) || empty($row['id']) || ($row['access']??'PUBLIC')!=='PUBLIC' || ($row['publish_status']??'published')!=='published') continue;
         if (!isset(archive_types()[$row['type']??''])) continue; $row['url']=archive_url($row['url']??''); if ($row['url']) $out[]=$row;

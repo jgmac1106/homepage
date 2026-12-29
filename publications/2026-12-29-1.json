@@ -1,0 +1,21 @@
+{
+  "url": "https://jgregorymcverry.com/notes/2026-12-29-1",
+  "files": {
+    "notes/2026-12-29-1.php": {
+      "before": null,
+      "after": "0efe960d2eb8b110331e037f02c210fae1bbcc66da9f07980ed1564c02492ebc",
+      "local": null
+    },
+    "archive/data/new-posts.json": {
+      "before": "1131c1b2ec76744ce65f4fef5ad27190e541f1f3ea82311498bb7c207756e516",
+      "after": "0b324e32bebfb6f4d15f193b34e236c506d7cfa38905cd1b8e39fd7dc776fe63",
+      "local": "1131c1b2ec76744ce65f4fef5ad27190e541f1f3ea82311498bb7c207756e516"
+    },
+    "archive/library.php": {
+      "before": "9d4470dc3f4403803ebcf6afda8f673251bfd08984c61c4623b4b1e440a876fb",
+      "after": "ddce371bd1103ca501ffa5709254769f8629dacd7f56523d34596f97a3c58199",
+      "local": "ddce371bd1103ca501ffa5709254769f8629dacd7f56523d34596f97a3c58199"
+    }
+  },
+  "published_at": "2026-12-29T15:22:38.332904+00:00"
+}
