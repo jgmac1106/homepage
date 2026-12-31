@@ -5,15 +5,10 @@
 <link rel="alternate" type="application/rss+xml" href="https://quickthoughts.jgregorymcverry.com/tag/smallpoems?_t=rss" title="poetry">
 <link rel="alternate" type="application/rss+xml" href="https://granary.iourl?input=html&output=rss&url=https%3A%2F%2Fjgregorymcverry.com%2Fmyphotos" title="photos">
 </head>
+<body>
 <?php include 'header.php'; ?>
-<script src="/script.js" defer></script>
 </header>
-<main >
-
-</div>
-
-<div class="contact">
-<div class="grid-container">
+<main class="homepage">
   <div class="item1">
     
     <p >
@@ -21,9 +16,27 @@
     </p>
 
   </div>
-  <div class="item2">
+  <?php
+  // The publisher writes escaped, newest-first cards to the local Articles index.
+  $articleIndex = __DIR__ . '/articles/index.html';
+  $articleGrid = is_readable($articleIndex) ? file_get_contents($articleIndex) : '';
+  preg_match_all('~<li><article class="article-card h-entry">.*?</article></li>~s', $articleGrid, $cards);
+  ?>
+  <section class="latest-articles" aria-labelledby="latest-title">
+    <div class="section-title">
+      <h1 id="latest-title">Latest articles</h1>
+      <a href="/articles/">All articles <span aria-hidden="true">→</span></a>
+    </div>
+    <?php if (!empty($cards[0])): ?>
+      <ol class="article-grid h-feed">
+        <?= implode("\n", array_slice($cards[0], 0, 3)) ?>
+      </ol>
+      <script src="/articles/images.js" defer></script>
+    <?php endif; ?>
+  </section>
+  <aside class="item2" aria-label="About Greg McVerry">
     <div class="h-card">
-      <img class="u-photo" style=" width:250px; border-radius:50%" src="/photos/assets/thumb.jpg" alt="me as an elf"><br>
+      <img class="u-photo" src="/photos/assets/thumb.jpg" alt="me as an elf"><br>
       <a class="p-name u-url" href="http://jgregorymcverry.com" rel="me">Greg McVerry</a><br>
       <a class="u-email" href="mailto:jgregmcverry@gmail.com">Email</a> <br>
       
@@ -49,11 +62,7 @@
         </ul>
       </div>
     </div>
-  </div>
-</div>
-</div>
-
-</div>
+  </aside>
 </main>
 <footer>
 <?php include 'footer.php'; ?>

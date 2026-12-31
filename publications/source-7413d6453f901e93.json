@@ -2,10 +2,15 @@
   "url": "https://jgregorymcverry.com/index",
   "files": {
     "index.php": {
-      "before": "6a42d2740669ddaec5387f1dbed333d2d2eb1a75b37d6f714790b3701283b2de",
-      "after": "b9729f5b55622eaf2d17cfddf594efbe41c0541937b5b8de7a63ee504121409f",
-      "local": "b9729f5b55622eaf2d17cfddf594efbe41c0541937b5b8de7a63ee504121409f"
+      "before": "b9729f5b55622eaf2d17cfddf594efbe41c0541937b5b8de7a63ee504121409f",
+      "after": "4cfdb02703116b9ba12c01c10fdfdb2b96a3333c6c7d1d797b019835e3eabf5b",
+      "local": "4cfdb02703116b9ba12c01c10fdfdb2b96a3333c6c7d1d797b019835e3eabf5b"
+    },
+    "styles.css": {
+      "before": "3083f3ccefa6e515fae1bf94c28909bd2b249b88c26468c5afd0c6ee4eaf4fef",
+      "after": "c79cc6b7f12edd95529642578a993b7df603b69029a5af9d43584d86d46e035a",
+      "local": "c79cc6b7f12edd95529642578a993b7df603b69029a5af9d43584d86d46e035a"
     }
   },
-  "published_at": "2026-09-18T00:04:59.286510+00:00"
+  "published_at": "2026-12-31T18:56:35.084323+00:00"
 }
