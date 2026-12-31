@@ -275,5 +275,18 @@
     "author": "Greg McVerry",
     "access": "PUBLIC",
     "publish_status": "published"
+  },
+  {
+    "id": "local:tenured-tankies",
+    "source": "local",
+    "type": "articles",
+    "url": "/tenured-tankies",
+    "title": "Dr. Ivan Katchanovski, Tenured Tankie  Spreading russian Narratives",
+    "summary": "Tracing the movement of how questionable scholarship reinforces russian narratives",
+    "date": "2026-12-31",
+    "tags": [],
+    "author": "Greg McVerry",
+    "access": "PUBLIC",
+    "publish_status": "published"
   }
 ]

@@ -1,0 +1,56 @@
+{
+  "url": "https://jgregorymcverry.com/tenured-tankies",
+  "files": {
+    "tenured-tankies.php": {
+      "before": null,
+      "after": "84663e5c1e39472675589c2f3cf451ef93beb7a553eed8fb144cca9fa0ca32c7",
+      "local": null
+    },
+    "archive/data/new-posts.json": {
+      "before": "ecc5289112a135b9cf25e1f50be686b5116d7cc87193fe5f08f45ede11214b29",
+      "after": "d43bd3740f1270546f63a5cc3d73cc200c8a0513f005809237e04f7865a25dc1",
+      "local": "ecc5289112a135b9cf25e1f50be686b5116d7cc87193fe5f08f45ede11214b29"
+    },
+    "archive/library.php": {
+      "before": "9d4470dc3f4403803ebcf6afda8f673251bfd08984c61c4623b4b1e440a876fb",
+      "after": "ddce371bd1103ca501ffa5709254769f8629dacd7f56523d34596f97a3c58199",
+      "local": "ddce371bd1103ca501ffa5709254769f8629dacd7f56523d34596f97a3c58199"
+    },
+    "articles/index.html": {
+      "before": "7f6c480e27ac596c8684dc0572a47ebd7eb0641a3cbad6fe7c975ea5b582c7c0",
+      "after": "720bc05e34602419bcdea76e67e2f30f9a1252d49e76bab6eed8a63031542612",
+      "local": "7f6c480e27ac596c8684dc0572a47ebd7eb0641a3cbad6fe7c975ea5b582c7c0"
+    },
+    "articles/page-2.html": {
+      "before": "999334f1e91b566aa90b3b3e55f3a0d5171836f6fdb2e846a6bd5c1f950a00aa",
+      "after": "8098cf95ef200afd8f19e67dc4b4b707722678cf1e82ce9b8f250d011c204a0b",
+      "local": "999334f1e91b566aa90b3b3e55f3a0d5171836f6fdb2e846a6bd5c1f950a00aa"
+    },
+    "articles/page-3.html": {
+      "before": "5721480b29f412aa7f2839a28a03fb799c548b3f927bd7c95dbbe3216824490d",
+      "after": "c6bd15c2b42ddce225202cfd4ea5aa905180b6311081e5481cf8d4e2cbc03a68",
+      "local": "5721480b29f412aa7f2839a28a03fb799c548b3f927bd7c95dbbe3216824490d"
+    },
+    "articles/page-4.html": {
+      "before": "d728e49f39add752e1696e465f56b00dc25cd5dc5cbc15b2ffaa4268a3396f1e",
+      "after": "23a904f7694676ebd5adaf450436214ba2556c1d8d27ef44df13452ac5666002",
+      "local": "d728e49f39add752e1696e465f56b00dc25cd5dc5cbc15b2ffaa4268a3396f1e"
+    },
+    "articles/page-5.html": {
+      "before": "e421162d46f7a12907ecc4af22e70be605ef021c533523e0de62bfc9a0781c4f",
+      "after": "f11a8f35ece9fabb73e4b556a34a0b36cb5ced8471f66bfac528ce54b91a722c",
+      "local": "e421162d46f7a12907ecc4af22e70be605ef021c533523e0de62bfc9a0781c4f"
+    },
+    "articles/page-6.html": {
+      "before": "6d615330d02b29fa483178f66aa404f1871f7089d1d12cc4ef244c0c2219a109",
+      "after": "fa114b2eb76f61ae57c469f7a1bae616f97ed16ca114f5bb38eeaade14707feb",
+      "local": "6d615330d02b29fa483178f66aa404f1871f7089d1d12cc4ef244c0c2219a109"
+    },
+    "articles/feed.xml": {
+      "before": "5c681ba3a797597d2503182fb765c2987c26cba937edc96ab52941c8c54c07db",
+      "after": "3b9c16dfd2eabd264a608c942a1c8b0b7df6fd4b0945c0e5f19f6351d03debb3",
+      "local": "5c681ba3a797597d2503182fb765c2987c26cba937edc96ab52941c8c54c07db"
+    }
+  },
+  "published_at": "2026-12-31T17:37:06.594542+00:00"
+}
