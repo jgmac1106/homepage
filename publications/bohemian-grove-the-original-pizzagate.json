@@ -1,0 +1,61 @@
+{
+  "url": "https://jgregorymcverry.com/bohemian-grove-the-original-pizzagate",
+  "files": {
+    "bohemian-grove-the-original-pizzagate.php": {
+      "before": null,
+      "after": "a81ff2608a0b35bde6c4587dccdef05c50e3f011178d8588aab4e700bf2856ae",
+      "local": null
+    },
+    "images/bohemian-grove-the-original-pizzagate.jpg": {
+      "before": null,
+      "after": "8be1742bbfea1952115b98a268aab9f11b77d906c7375d54fe71daeb1937b06b",
+      "local": "8be1742bbfea1952115b98a268aab9f11b77d906c7375d54fe71daeb1937b06b"
+    },
+    "archive/data/new-posts.json": {
+      "before": "0b324e32bebfb6f4d15f193b34e236c506d7cfa38905cd1b8e39fd7dc776fe63",
+      "after": "ecc5289112a135b9cf25e1f50be686b5116d7cc87193fe5f08f45ede11214b29",
+      "local": "0b324e32bebfb6f4d15f193b34e236c506d7cfa38905cd1b8e39fd7dc776fe63"
+    },
+    "archive/library.php": {
+      "before": "9d4470dc3f4403803ebcf6afda8f673251bfd08984c61c4623b4b1e440a876fb",
+      "after": "ddce371bd1103ca501ffa5709254769f8629dacd7f56523d34596f97a3c58199",
+      "local": "ddce371bd1103ca501ffa5709254769f8629dacd7f56523d34596f97a3c58199"
+    },
+    "articles/index.html": {
+      "before": "ed465f4329fe7bc35b989f0c216c28bc9dbf56dd7044f6df6d9768cc5993cbe7",
+      "after": "7f6c480e27ac596c8684dc0572a47ebd7eb0641a3cbad6fe7c975ea5b582c7c0",
+      "local": "ed465f4329fe7bc35b989f0c216c28bc9dbf56dd7044f6df6d9768cc5993cbe7"
+    },
+    "articles/page-2.html": {
+      "before": "487b2ad3dba471792f4ad310d87d14c657fdbbb7fb1955c76130ffe7a732046d",
+      "after": "999334f1e91b566aa90b3b3e55f3a0d5171836f6fdb2e846a6bd5c1f950a00aa",
+      "local": "487b2ad3dba471792f4ad310d87d14c657fdbbb7fb1955c76130ffe7a732046d"
+    },
+    "articles/page-3.html": {
+      "before": "cf6adcbedc3902b197665907e5a26cf3b45f0a6e807e5f51aa2ce724bacff5ac",
+      "after": "5721480b29f412aa7f2839a28a03fb799c548b3f927bd7c95dbbe3216824490d",
+      "local": "cf6adcbedc3902b197665907e5a26cf3b45f0a6e807e5f51aa2ce724bacff5ac"
+    },
+    "articles/page-4.html": {
+      "before": "8ca37712736a19ec68be298bb227907d12c74ec4e20cf2546646d35bbe3b7c58",
+      "after": "d728e49f39add752e1696e465f56b00dc25cd5dc5cbc15b2ffaa4268a3396f1e",
+      "local": "8ca37712736a19ec68be298bb227907d12c74ec4e20cf2546646d35bbe3b7c58"
+    },
+    "articles/page-5.html": {
+      "before": "6d6d3a98ab0a4daf09d83ca4f36e352226147c5c05d8f5953bef872f35fd7710",
+      "after": "e421162d46f7a12907ecc4af22e70be605ef021c533523e0de62bfc9a0781c4f",
+      "local": "6d6d3a98ab0a4daf09d83ca4f36e352226147c5c05d8f5953bef872f35fd7710"
+    },
+    "articles/page-6.html": {
+      "before": "b215d40f2827d0f0ec168fd75d8e358fd01d04155ec7173bd6a1d2c4867e7ba0",
+      "after": "6d615330d02b29fa483178f66aa404f1871f7089d1d12cc4ef244c0c2219a109",
+      "local": "b215d40f2827d0f0ec168fd75d8e358fd01d04155ec7173bd6a1d2c4867e7ba0"
+    },
+    "articles/feed.xml": {
+      "before": "ec0df53ad4ff45f79c504df49e30f9eed26fb15c46e74e32bf8a8ec36acea28f",
+      "after": "5c681ba3a797597d2503182fb765c2987c26cba937edc96ab52941c8c54c07db",
+      "local": "ec0df53ad4ff45f79c504df49e30f9eed26fb15c46e74e32bf8a8ec36acea28f"
+    }
+  },
+  "published_at": "2026-12-31T01:31:10.594835+00:00"
+}

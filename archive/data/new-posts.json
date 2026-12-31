@@ -262,5 +262,18 @@
     "author": "Greg McVerry",
     "access": "PUBLIC",
     "publish_status": "published"
+  },
+  {
+    "id": "local:bohemian-grove-the-original-pizzagate",
+    "source": "local",
+    "type": "articles",
+    "url": "/bohemian-grove-the-original-pizzagate",
+    "title": "Bohemian Grove: The Original Pizzagate",
+    "summary": "How a century-old retreat for America's elite became a satanic conspiracy theory—and inspired an armed man who believed he was saving children from sacrifice.",
+    "date": "2026-12-30",
+    "tags": [],
+    "author": "Greg McVerry",
+    "access": "PUBLIC",
+    "publish_status": "published"
   }
 ]
