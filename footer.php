@@ -47,4 +47,34 @@
       <a  href="https://indieweb.org/webmention"><img src="https://indieweb.org/images/0/03/webmention-button.png"></a>
       <a href="https://microformats.org"><img src="https://indieweb.org/images/7/72/microformats-button.png"></a>
     </div>
+<script>
+// Use the table's own headings for mobile cards. Keep complex tables scrollable.
+document.querySelectorAll(".longreads article:not(.note) .copy table").forEach(table => {
+  if (table.tHead?.rows.length !== 1 || table.tFoot || table.querySelector("table")) return;
+
+  const headings = Array.from(table.tHead.rows[0].cells);
+  const simple = cell => cell.rowSpan === 1 && cell.colSpan === 1;
+  if (headings.length < 2 || !headings.every(cell =>
+    cell.tagName === "TH" && simple(cell) && cell.textContent.trim()
+  )) return;
+
+  const rows = Array.from(table.tBodies).flatMap(body => Array.from(body.rows));
+  const dataRows = rows.filter(row => !(
+    row.cells.length === 1 && row.cells[0].matches('th[scope="rowgroup"]') &&
+    row.cells[0].colSpan === headings.length
+  ));
+  if (!dataRows.length || !dataRows.every(row =>
+    row.cells.length === headings.length &&
+    Array.from(row.cells).every(cell => cell.tagName === "TD" && simple(cell))
+  )) return;
+
+  const labels = headings.map(cell => cell.textContent.trim());
+  for (const row of dataRows) {
+    for (const cell of row.cells) {
+      if (!cell.hasAttribute("data-label")) cell.dataset.label = labels[cell.cellIndex];
+    }
+  }
+  table.classList.add("row-cards");
+});
+</script>
   </footer>
